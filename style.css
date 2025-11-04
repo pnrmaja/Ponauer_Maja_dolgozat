@@ -1,0 +1,102 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: lightblue;
+    color: rgb(74, 74, 94);
+}
+.tarolo{
+    width: 80%;
+    max-width: 700px;
+    margin: auto;
+}
+.tartalom{
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.fejlec{
+    background-color:rgb(43, 43, 77) ;
+    font-family: Broadway;
+    font-size: 40px;
+    text-transform: capitalize;
+    text-align: center;
+    letter-spacing: 5px;
+    color: lightblue;
+    height: 150px;
+}
+.menu{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(52, 52, 104);
+    background-color: lightblue;
+}
+.menu ul{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(52, 52, 104);
+    list-style-type: none;
+    display: grid;
+    grid-template-columns: repeat(2,auto);
+    background-color: rgb(85, 85, 129);
+    height: 30px;
+    
+}
+.menu li{
+    list-style-type: none;
+}
+.menu li a{
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+.menu li:hover a{
+    color: rgb(52, 52, 104);
+    background-color: lightblue;
+}
+.kepek{
+    background-color: white;
+    margin: 10px;
+    padding: 20px;
+}
+img{
+    width: 100%;
+}
+p{
+    text-align: justify;
+}
+.kepek h2{
+    text-align: center;
+}
+
+@media  screen and (max-width:700px) {
+    .tarolo{
+        padding: 0 10px;
+    }
+    .menu ul{
+        grid-template-columns:1fr 1fr ;
+    }
+    .tartalom{
+        grid-template-columns: 2fr 1fr;
+    }
+    .kepek img{
+        margin: 0 auto;
+    }
+    
+}
+@media  screen and (max-width:500px) {
+    .tarolo{
+        padding: 0 10px;
+    }
+    .menu ul{
+        grid-template-columns:1fr ;
+    }
+    .tartalom{
+        grid-template-columns: 1fr;
+    }
+    .kepek img{
+        margin: 0 auto;
+    }
+    
+}
