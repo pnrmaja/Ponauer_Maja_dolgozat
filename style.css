@@ -10,10 +10,16 @@ body{
     max-width: 700px;
     margin: auto;
 }
-.tartalom{
+/* .tartalom{
     padding: 20px;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
+} */
+.tartalom {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 oszlop egymás mellett */
+  gap: 20px;
+  align-items: start; /* minden doboz tetejét egy vonalba igazítja */
 }
 .fejlec{
     background-color:rgb(43, 43, 77) ;
@@ -25,7 +31,7 @@ body{
     color: lightblue;
     height: 150px;
 }
-.menu{
+/* .menu{
     font-size: 20px;
     font-family: 'Times New Roman', Times, serif;
     color: rgb(52, 52, 104);
@@ -54,11 +60,67 @@ body{
 .menu li:hover a{
     color: rgb(52, 52, 104);
     background-color: lightblue;
+} */
+ .menu {
+  background-color: lightblue;
+  padding: 10px 0;
+}
+
+.menu ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, auto));
+  justify-content: center; /* vízszintesen középre igazítja az egész rácsot */
+  align-items: center;     /* függőlegesen középre igazítja az elemeket */
+  gap: 10px;               /* térköz a menüpontok között */
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: rgb(85, 85, 129);
+}
+
+.menu li a {
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: lightblue;
+  background-color: rgb(52, 52, 104);
+  display: block;
+  text-align: center;
+}
+
+.menu li:hover a {
+  color: rgb(52, 52, 104);
+  background-color: lightblue;
 }
 .kepek{
     background-color: white;
     margin: 10px;
     padding: 20px;
+
+}
+.kepek {
+  display: grid;
+  grid-template-rows: auto auto 1fr; /* cím - kép - szöveg */
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.kepek h2 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.kepek img {
+  width: 100%;
+  height: auto;
+}
+
+.kepek p {
+  text-align: justify;
+  margin-top: 10px;
 }
 img{
     width: 100%;
@@ -69,8 +131,14 @@ p{
 .kepek h2{
     text-align: center;
 }
+.tartalom {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
 
-@media  screen and (max-width:700px) {
+/* @media  screen and (max-width:700px) {
     .tarolo{
         padding: 0 10px;
     }
@@ -99,4 +167,4 @@ p{
         margin: 0 auto;
     }
     
-}
+} */
